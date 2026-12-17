@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f6f8; color: #222222; line-height: 1.6; }
+h1 { font-family: Georgia, serif; }
+header { background-color: #1f3a5f; color: white; padding: 15px 30px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+nav { display: flex; gap: 20px; }
+nav a { color: white; text-decoration: none; font-weight: bold; }
+nav a:hover { text-decoration: underline; }
+main { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+section { background-color: white; padding: 20px; margin-bottom: 20px; border: 1px solid #dddddd; border-radius: 8px; }
+#welcome { border-left: 6px solid #1f3a5f; }
+.highlight { color: #c0392b; font-weight: bold; }
+img { max-width: 100%; }
+.cards { display: flex; flex-wrap: wrap; gap: 15px; }
+.card { flex: 1; min-width: 200px; padding: 15px; border: 1px solid #999999; border-radius: 8px; text-align: center; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #999999; padding: 8px; }
+th { background-color: #1f3a5f; color: white; }
+label { display: block; margin-top: 10px; font-weight: bold; }
+input, textarea, select { width: 100%; padding: 8px; }
+button { margin-top: 12px; padding: 10px 20px; background-color: #1f3a5f; color: white; border: none; border-radius: 4px; cursor: pointer; }
+footer { text-align: center; padding: 15px; background-color: #1f3a5f; color: white; }
+
+/* Professional finish */
+header h1 { margin: 0; }
+nav a { padding: 6px 14px; border-radius: 20px; }
+nav a:hover, nav a.active { background-color: white; color: #1f3a5f; text-decoration: none; }
+section { padding: 28px; box-shadow: 0 4px 14px rgba(31, 58, 95, 0.08); }
+h2 { color: #1f3a5f; margin-top: 0; }
+.hero { display: flex; flex-wrap: wrap; gap: 25px; align-items: center; }
+.hero div { flex: 1; min-width: 240px; }
+.hero img { border-radius: 12px; }
+.btn { display: inline-block; margin: 0 8px 8px 0; padding: 9px 18px; background-color: #1f3a5f; color: white; border-radius: 6px; text-decoration: none; }
+.card { border-color: #dddddd; border-top: 4px solid #1f3a5f; }
+.card h3 { margin: 0; }
+input, textarea, select { border: 1px solid #999999; border-radius: 6px; font: inherit; }
